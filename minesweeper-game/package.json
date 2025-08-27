@@ -1,0 +1,13 @@
+{
+  "name": "minesweeper-game",
+  "version": "1.0.0",
+  "description": "Classic Minesweeper Game - Find all mines without clicking on them!",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 3000",
+    "serve": "npx serve ."
+  },
+  "keywords": ["minesweeper", "game", "html5", "javascript", "puzzle"],
+  "author": "Ariz",
+  "license": "MIT"
+}
